@@ -25,3 +25,7 @@ dist/
 *.dSYM
 *.dSYM.zip
 *.app.zip
+
+# Python tooling caches
+__pycache__/
+*.pyc
